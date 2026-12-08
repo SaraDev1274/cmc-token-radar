@@ -1,0 +1,553 @@
+{
+  "note": "Truncated excerpts of real CoinMarketCap Pro API responses captured by main.ts. API key is never written here.",
+  "captured_at": "2026-12-08T00:57:57.759Z",
+  "calls": [
+    {
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "credit_count": 1,
+      "timestamp": "2026-12-08T00:57:57.759Z"
+    },
+    {
+      "endpoint": "/v1/global-metrics/quotes/latest",
+      "credit_count": 1,
+      "timestamp": "2026-12-08T00:58:00.219Z"
+    },
+    {
+      "endpoint": "/v2/cryptocurrency/quotes/latest",
+      "credit_count": 1,
+      "timestamp": "2026-12-08T00:58:02.865Z"
+    }
+  ],
+  "listings_latest_first_3": [
+    {
+      "id": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "slug": "bitcoin",
+      "infinite_supply": false,
+      "circulating_supply": 20119925,
+      "total_supply": 20119925,
+      "max_supply": 21000000,
+      "date_added": "2010-07-13T00:00:00.000Z",
+      "num_market_pairs": 12808,
+      "cmc_rank": 1,
+      "last_updated": "2026-12-08T00:57:52.041Z",
+      "tvl_ratio": null,
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "minted_market_cap": 945296304317.68,
+      "quote": {
+        "USD": {
+          "price": 46983.09284540948,
+          "volume_24h": 46093352345.238396,
+          "cex_volume_24h": 46010823322.526215,
+          "dex_volume_24h": 82529022.71217951,
+          "volume_change_24h": 19.011826540151,
+          "percent_change_1h": -1.110044535442,
+          "percent_change_24h": 1.657161081313,
+          "percent_change_7d": -20.906395750812,
+          "percent_change_30d": -37.910835908996,
+          "percent_change_60d": -42.589049866133,
+          "percent_change_90d": -40.35326526585,
+          "market_cap": 945296304317.6753,
+          "market_cap_dominance": 55.338,
+          "fully_diluted_market_cap": 986644949753.6,
+          "tvl": null,
+          "last_updated": "2026-12-08T00:57:52.041Z"
+        }
+      },
+      "tags": [
+        "mineable",
+        "pow",
+        "sha-256",
+        "store-of-value",
+        "state-channel",
+        "coinbase-ventures-portfolio",
+        "three-arrows-capital-portfolio",
+        "polychain-capital-portfolio",
+        "binance-labs-portfolio",
+        "blockchain-capital-portfolio",
+        "boostvc-portfolio",
+        "cms-holdings-portfolio",
+        "dcg-portfolio",
+        "dragonfly-capital-portfolio",
+        "electric-capital-portfolio",
+        "fabric-ventures-portfolio",
+        "framework-ventures-portfolio",
+        "galaxy-digital-portfolio",
+        "huobi-capital-portfolio",
+        "alameda-research-portfolio",
+        "a16z-portfolio",
+        "1confirmation-portfolio",
+        "winklevoss-capital-portfolio",
+        "usv-portfolio",
+        "placeholder-ventures-portfolio",
+        "pantera-capital-portfolio",
+        "multicoin-capital-portfolio",
+        "paradigm-portfolio",
+        "bitcoin-ecosystem",
+        "layer-1",
+        "ftx-bankruptcy-estate",
+        "2017-2018-alt-season",
+        "us-strategic-crypto-reserve",
+        "binance-ecosystem",
+        "binance-listing",
+        "sec-cftc-token-taxonomy",
+        "sec-cftc-digital-commodities"
+      ]
+    },
+    {
+      "id": 1027,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "slug": "ethereum",
+      "infinite_supply": true,
+      "circulating_supply": 122282198.3174373,
+      "total_supply": 122282198.3174373,
+      "max_supply": null,
+      "date_added": "2015-08-07T00:00:00.000Z",
+      "num_market_pairs": 14566,
+      "cmc_rank": 2,
+      "last_updated": "2026-12-08T00:57:52.075Z",
+      "tvl_ratio": null,
+      "platform": null,
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "minted_market_cap": 175506636825.17,
+      "quote": {
+        "USD": {
+          "price": 1435.2590911848683,
+          "volume_24h": 14269173457.842047,
+          "cex_volume_24h": 13961069969.574608,
+          "dex_volume_24h": 308103488.26743734,
+          "volume_change_24h": -2.750635833481,
+          "percent_change_1h": -0.628167488316,
+          "percent_change_24h": 0.368611518102,
+          "percent_change_7d": -13.517679924341,
+          "percent_change_30d": -35.730023090827,
+          "percent_change_60d": -42.110076336645,
+          "percent_change_90d": -42.497277369417,
+          "market_cap": 175506636825.17288,
+          "market_cap_dominance": 10.2731,
+          "fully_diluted_market_cap": 175506636825.17,
+          "tvl": null,
+          "last_updated": "2026-12-08T00:57:52.075Z"
+        }
+      },
+      "tags": [
+        "pos",
+        "smart-contracts",
+        "ethereum-ecosystem",
+        "coinbase-ventures-portfolio",
+        "three-arrows-capital-portfolio",
+        "polychain-capital-portfolio",
+        "binance-labs-portfolio",
+        "blockchain-capital-portfolio",
+        "boostvc-portfolio",
+        "cms-holdings-portfolio",
+        "dcg-portfolio",
+        "dragonfly-capital-portfolio",
+        "electric-capital-portfolio",
+        "fabric-ventures-portfolio",
+        "framework-ventures-portfolio",
+        "hashkey-capital-portfolio",
+        "kenetic-capital-portfolio",
+        "huobi-capital-portfolio",
+        "alameda-research-portfolio",
+        "a16z-portfolio",
+        "1confirmation-portfolio",
+        "winklevoss-capital-portfolio",
+        "usv-portfolio",
+        "placeholder-ventures-portfolio",
+        "pantera-capital-portfolio",
+        "multicoin-capital-portfolio",
+        "paradigm-portfolio",
+        "ethereum-pow-ecosystem",
+        "layer-1",
+        "ftx-bankruptcy-estate",
+        "sora-ecosystem",
+        "rsk-rbtc-ecosystem",
+        "world-liberty-financial-portfolio",
+        "us-strategic-crypto-reserve",
+        "binance-ecosystem",
+        "binance-listing",
+        "abstract-chain-ecosystem",
+        "unichain-ecosystem",
+        "soneium-ecosystem",
+        "sophon-ecosystem",
+        "sec-cftc-token-taxonomy",
+        "sec-cftc-digital-commodities",
+        "anubis-ecosystem",
+        "robinhood-ecosystem"
+      ]
+    },
+    {
+      "id": 825,
+      "name": "Tether USDt",
+      "symbol": "USDT",
+      "slug": "tether",
+      "infinite_supply": true,
+      "circulating_supply": 171893315991.7403,
+      "total_supply": 180222608051.18387,
+      "max_supply": null,
+      "date_added": "2015-02-25T00:00:00.000Z",
+      "num_market_pairs": 209855,
+      "cmc_rank": 3,
+      "last_updated": "2026-12-08T00:57:52.067Z",
+      "tvl_ratio": null,
+      "platform": {
+        "id": 1027,
+        "slug": "ethereum",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "token_address": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+      },
+      "self_reported_circulating_supply": null,
+      "self_reported_market_cap": null,
+      "minted_market_cap": 180086187804.15,
+      "quote": {
+        "USD": {
+          "price": 0.9992430458724907,
+          "volume_24h": 73884432428.35335,
+          "cex_volume_24h": 72201936443.63872,
+          "dex_volume_24h": 1682495984.714736,
+          "volume_change_24h": 15.494719523743,
+          "percent_change_1h": -0.010154253716,
+          "percent_change_24h": 0.014032817472,
+          "percent_change_7d": 0.050748028108,
+          "percent_change_30d": 0.066322139272,
+          "percent_change_60d": 0.007733374976,
+          "percent_change_90d": -0.066636811155,
+          "market_cap": 171763200636.70908,
+          "market_cap_dominance": 10.0519,
+          "fully_diluted_market_cap": 180086187804.15,
+          "tvl": null,
+          "last_updated": "2026-12-08T00:57:52.067Z"
+        }
+      },
+      "tags": [
+        "stablecoin",
+        "asset-backed-stablecoin",
+        "usd-stablecoin",
+        "ethereum-pow-ecosystem",
+        "fiat-stablecoin",
+        "tron20-ecosystem",
+        "rsk-rbtc-ecosystem",
+        "venom-ecosystem",
+        "world-liberty-financial-portfolio",
+        "binance-ecosystem",
+        "binance-listing",
+        "peaq-ecosystem",
+        "etherlink-ecosystem",
+        "duckchain-ecosystem",
+        "onus-ecosystem",
+        "sophon-ecosystem",
+        "xlayer-ecosystem"
+      ]
+    }
+  ],
+  "quotes_latest_ids": [
+    "1",
+    "52",
+    "825",
+    "1027",
+    "1437",
+    "1839",
+    "1958",
+    "3408",
+    "5426",
+    "32196"
+  ],
+  "quotes_latest_first": {
+    "tags": [
+      {
+        "slug": "mineable",
+        "name": "Mineable",
+        "category": "OTHERS"
+      },
+      {
+        "slug": "pow",
+        "name": "PoW",
+        "category": "ALGORITHM"
+      },
+      {
+        "slug": "sha-256",
+        "name": "SHA-256",
+        "category": "ALGORITHM"
+      },
+      {
+        "slug": "store-of-value",
+        "name": "Store Of Value",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "state-channel",
+        "name": "State Channel",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "coinbase-ventures-portfolio",
+        "name": "Coinbase Ventures Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "three-arrows-capital-portfolio",
+        "name": "Three Arrows Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "polychain-capital-portfolio",
+        "name": "Polychain Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "binance-labs-portfolio",
+        "name": "YZi Labs Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "blockchain-capital-portfolio",
+        "name": "Blockchain Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "boostvc-portfolio",
+        "name": "BoostVC Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "cms-holdings-portfolio",
+        "name": "CMS Holdings Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "dcg-portfolio",
+        "name": "DCG Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "dragonfly-capital-portfolio",
+        "name": "DragonFly Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "electric-capital-portfolio",
+        "name": "Electric Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "fabric-ventures-portfolio",
+        "name": "Fabric Ventures Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "framework-ventures-portfolio",
+        "name": "Framework Ventures Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "galaxy-digital-portfolio",
+        "name": "Galaxy Digital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "huobi-capital-portfolio",
+        "name": "Huobi Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "alameda-research-portfolio",
+        "name": "Alameda Research Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "a16z-portfolio",
+        "name": "a16z Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "1confirmation-portfolio",
+        "name": "1Confirmation Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "winklevoss-capital-portfolio",
+        "name": "Winklevoss Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "usv-portfolio",
+        "name": "USV Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "placeholder-ventures-portfolio",
+        "name": "Placeholder Ventures Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "pantera-capital-portfolio",
+        "name": "Pantera Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "multicoin-capital-portfolio",
+        "name": "Multicoin Capital Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "paradigm-portfolio",
+        "name": "Paradigm Portfolio",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "bitcoin-ecosystem",
+        "name": "Bitcoin Ecosystem",
+        "category": "PLATFORM"
+      },
+      {
+        "slug": "layer-1",
+        "name": "Layer 1",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "ftx-bankruptcy-estate",
+        "name": "FTX Bankruptcy Estate ",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "2017-2018-alt-season",
+        "name": "2017/18 Alt season",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "us-strategic-crypto-reserve",
+        "name": "US Strategic Crypto Reserve",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "binance-ecosystem",
+        "name": "Binance Ecosystem",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "binance-listing",
+        "name": "Binance Listing",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "sec-cftc-token-taxonomy",
+        "name": "SEC/CFTC Token Taxonomy",
+        "category": "CATEGORY"
+      },
+      {
+        "slug": "sec-cftc-digital-commodities",
+        "name": "SEC/CFTC Digital Commodities",
+        "category": "CATEGORY"
+      }
+    ],
+    "id": 1,
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "slug": "bitcoin",
+    "is_active": 1,
+    "infinite_supply": false,
+    "is_fiat": 0,
+    "circulating_supply": 20119925,
+    "total_supply": 20119925,
+    "max_supply": 21000000,
+    "date_added": "2010-07-13T00:00:00.000Z",
+    "num_market_pairs": 12808,
+    "cmc_rank": 1,
+    "last_updated": "2026-12-08T00:58:02.037Z",
+    "tvl_ratio": null,
+    "platform": null,
+    "self_reported_circulating_supply": null,
+    "self_reported_market_cap": null,
+    "minted_market_cap": 945137358102.64,
+    "quote": {
+      "USD": {
+        "price": 46975.19290467712,
+        "volume_24h": 46093352345.238396,
+        "volume_change_24h": 19.008782773311,
+        "cex_volume_24h": 46010823322.526215,
+        "dex_volume_24h": 82529022.71217951,
+        "percent_change_1h": -1.212687682523,
+        "percent_change_24h": 1.589042172486,
+        "percent_change_7d": -20.949108897282,
+        "percent_change_30d": -37.928733317028,
+        "percent_change_60d": -42.58324532539,
+        "percent_change_90d": -40.371116971877,
+        "market_cap": 945137358102.6359,
+        "market_cap_dominance": 55.3287,
+        "fully_diluted_market_cap": 986479050998.22,
+        "tvl": null,
+        "last_updated": "2026-12-08T00:57:02.000Z"
+      }
+    }
+  },
+  "global_metrics": {
+    "quote": {
+      "USD": {
+        "total_market_cap": 1709349837523.2231,
+        "total_volume_24h": 94122205968.1,
+        "total_volume_24h_reported": 660161852604.25,
+        "altcoin_volume_24h": 47958656486.82436,
+        "altcoin_volume_24h_reported": 390034597562.2242,
+        "altcoin_market_cap": 764483070747.1548,
+        "defi_volume_24h": 10480872000.067553,
+        "defi_market_cap": 52493748572.96709,
+        "defi_volume_24h_reported": 181883190600.7142,
+        "defi_24h_percentage_change": 12.705445773,
+        "stablecoin_volume_24h": 97757295169.86555,
+        "stablecoin_volume_24h_reported": 644641273653.2526,
+        "stablecoin_market_cap": 264069711604.93927,
+        "stablecoin_24h_percentage_change": 20.7225832058,
+        "derivatives_volume_24h": 873279774354.0162,
+        "derivatives_volume_24h_reported": 912861288454.9004,
+        "derivatives_24h_percentage_change": 27.2834716553,
+        "total_market_cap_yesterday": 1698035778020.6448,
+        "total_volume_24h_yesterday": 82301166371.96,
+        "total_market_cap_yesterday_percentage_change": 0.66630277,
+        "total_volume_24h_yesterday_percentage_change": 14.36314954,
+        "last_updated": "2026-12-08T00:56:59.999Z"
+      }
+    },
+    "btc_dominance": 55.276383220953,
+    "eth_dominance": 10.261706045143,
+    "active_cryptocurrencies": 7759,
+    "total_cryptocurrencies": 40342,
+    "active_market_pairs": 105191,
+    "active_exchanges": 989,
+    "total_exchanges": 13521,
+    "last_updated": "2026-12-08T00:56:59.999Z",
+    "eth_dominance_yesterday": 10.30162018,
+    "btc_dominance_yesterday": 54.77623782,
+    "eth_dominance_24h_percentage_change": -0.039914134857,
+    "btc_dominance_24h_percentage_change": 0.500145400953,
+    "defi_volume_24h": 10480872000.067553,
+    "defi_volume_24h_reported": 181883190600.7142,
+    "defi_market_cap": 52493748572.96709,
+    "defi_24h_percentage_change": 12.705445773014,
+    "stablecoin_volume_24h": 97757295169.86555,
+    "stablecoin_volume_24h_reported": 644641273653.2526,
+    "stablecoin_market_cap": 264069711604.93927,
+    "stablecoin_24h_percentage_change": 20.722583205778,
+    "derivatives_volume_24h": 873279774354.0162,
+    "derivatives_volume_24h_reported": 912861288454.9004,
+    "derivatives_24h_percentage_change": 27.283471655305,
+    "total_crypto_dex_currencies": 67742955,
+    "today_incremental_crypto_number": 0,
+    "past_24h_incremental_crypto_number": 61520,
+    "past_7d_incremental_crypto_number": 446422,
+    "past_30d_incremental_crypto_number": 1969453,
+    "today_change_percent": 0.000035428051,
+    "tracked_yearly_number": {
+      "maxIncrementalNumber": 7681147,
+      "minIncrementalNumber": 24,
+      "maxIncrementalDate": "2026-03-19T00:00:00.000Z",
+      "minIncrementalDate": "2026-12-07T00:00:00.000Z"
+    }
+  }
+}
