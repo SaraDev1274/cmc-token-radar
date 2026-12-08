@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CMC Token Radar — live CoinMarketCap data, re-ranked by momentum &amp; liquidity</title>
+<link rel="stylesheet" href="app.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">&#9673;</span>
+    <div>
+      <h1>CMC Token Radar</h1>
+      <p class="tagline">Live CoinMarketCap listings, re-ranked by 7-day momentum, real liquidity and maturity — not just size.</p>
+    </div>
+  </div>
+  <div id="meta" class="meta"></div>
+</header>
+
+<nav class="filters" aria-label="Board filters">
+  <input id="search" type="search" placeholder="Search by name, symbol, slug or platform…" aria-label="Search tokens" />
+  <select id="platform-filter" aria-label="Filter by platform">
+    <option value="">All platforms</option>
+  </select>
+  <label class="toggle"><input id="movers-only" type="checkbox" /> Radar ≠ CMC rank only</label>
+  <span id="result-count" class="result-count" role="status"></span>
+</nav>
+
+<main id="board-view">
+  <table id="board-table">
+    <thead>
+      <tr>
+        <th data-sort="rank" class="sortable sorted-asc">Radar rank</th>
+        <th data-sort="cmc_rank" class="sortable num">CMC rank</th>
+        <th data-sort="name" class="sortable">Token</th>
+        <th data-sort="price_usd" class="sortable num">Price</th>
+        <th data-sort="market_cap_usd" class="sortable num">Market cap</th>
+        <th data-sort="volume_24h_usd" class="sortable num">Volume 24h</th>
+        <th data-sort="percent_change_7d" class="sortable num">7d %</th>
+        <th data-sort="breakdown.radar_score" class="sortable num">Radar score</th>
+      </tr>
+    </thead>
+    <tbody id="board-body"></tbody>
+  </table>
+  <p id="empty-state" class="empty-state" hidden>No token matches that filter.</p>
+</main>
+
+<aside id="detail-view" class="detail-view" hidden aria-labelledby="detail-name">
+  <button id="detail-close" class="close-btn" aria-label="Close detail view">&times;</button>
+  <div id="detail-body"></div>
+</aside>
+<div id="detail-backdrop" class="backdrop" hidden></div>
+
+<footer class="methodology">
+  <h2>How the Radar score works</h2>
+  <p id="methodology-text"></p>
+  <p>Data: CoinMarketCap Pro API — <code>/v1/cryptocurrency/listings/latest</code>, <code>/v1/global-metrics/quotes/latest</code>, <code>/v2/cryptocurrency/quotes/latest</code>. Built for Build with CMC (DoraHacks × CoinMarketCap). This is a screening tool, not investment advice.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
